@@ -1,0 +1,6 @@
+{
+  "name": "Supervillain To-Do List",
+  "description": "A dramatic, slightly incompetent cartoon supervillain to-do list that rewrites your mundane chores into epic masterplans for world domination.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
