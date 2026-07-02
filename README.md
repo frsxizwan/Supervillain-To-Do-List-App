@@ -2,15 +2,6 @@
 <img width="1200" height="475" alt="GHBanner" src="SuperVillain To-Do List App.png" />
 </div>
 
-# Run and deploy your AI Studio app
-
-This contains everything you need to run your app locally.
-
-View your app in AI Studio: https://ai.studio/apps/7fb405d5-3c6f-4698-aaaa-304624525ff9
-
-## Run Locally
-
-**Prerequisites:**  Node.js
 
 
 1. Install dependencies:
